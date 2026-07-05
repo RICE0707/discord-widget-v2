@@ -1,0 +1,17 @@
+{
+  "name": "discord-widget",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sync your own Discord profile widget (widgets v2) data via the identities profile API.",
+  "scripts": {
+    "authorize": "node --env-file=.env src/cli.ts authorize",
+    "sync": "node --env-file=.env src/cli.ts sync",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
